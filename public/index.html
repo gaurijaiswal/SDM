@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta name="google-site-verification" content="FeAS9TUTKpoBKx7xsjykPek0OtvNK96UQffMgbvt8kk" />s
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CakeCrate — Fresh Artisanal &amp; Eggless Cakes Delivered Daily</title>
+  <meta name="description"
+    content="Order handcrafted signature cakes, Korean bento cakes, and fresh cupcakes from CakeCrate. 100% eggless options, live weight pricing, and warm same-day doorstep delivery.">
+  <meta name="keywords"
+    content="CakeCrate, online cake delivery, eggless cakes, bento cakes, birthday cakes, cupcakes, artisanal bakery, fresh cakes India">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#FFFDF9">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="CakeCrate — Fresh Artisanal &amp; Eggless Cakes">
+  <meta property="og:description"
+    content="Small-batch signature cakes, cute bento cakes, and frosted cupcakes baked fresh every morning. Order online in seconds.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CakeCrate">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:image"
+    content="https://images.unsplash.com/photo-1750680230074-a2046d59ba02?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CakeCrate — Fresh Artisanal &amp; Eggless Cakes">
+  <meta name="twitter:description"
+    content="Handcrafted cakes, bento cakes, and cupcakes delivered fresh with eggless choices.">
+  <meta name="twitter:image"
+    content="https://images.unsplash.com/photo-1750680230074-a2046d59ba02?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="/images/logo.jpg">
+  <link rel="apple-touch-icon" href="/images/logo.jpg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="/style.css">
+
+  <!-- Bakery JSON-LD Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "CakeCrate",
+    "description": "Artisanal online cake bakery offering signature cakes, Korean bento cakes, and freshly frosted cupcakes with 100% eggless options.",
+    "logo": "/images/logo.jpg",
+    "image": "https://images.unsplash.com/photo-1750680230074-a2046d59ba02?auto=format&fit=crop&w=1200&q=80",
+    "priceRange": "₹₹",
+    "servesCuisine": "Bakery, Cakes, Desserts",
+    "telephone": "+91-98765-43210",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "28 Artisan Lane, Indiranagar",
+      "addressLocality": "Bengaluru",
+      "addressRegion": "KA",
+      "postalCode": "560038",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "09:00",
+        "closes": "21:30"
+      }
+    ],
+    "hasMenu": {
+      "@type": "Menu",
+      "name": "CakeCrate Menu",
+      "hasMenuSection": [
+        { "@type": "MenuSection", "name": "Signature Cakes" },
+        { "@type": "MenuSection", "name": "Bento Cakes" },
+        { "@type": "MenuSection", "name": "Cupcakes" }
+      ]
+    }
+  }
+  </script>
+</head>
+
+<body class="storefront-body">
+  <a class="skip-link" href="#menu">Skip to cake menu</a>
+
+  <div class="announcement-bar" role="region" aria-label="Store announcement">
+    Free delivery on every order &bull; Baked fresh daily &bull; <strong>100% Eggless</strong> options available
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="CakeCrate home">
+        <span class="brand-mark">
+          <img src="/images/logo.jpg" alt="CakeCrate Premium Cake Shop logo" class="brand-logo-img" width="48"
+            height="48">
+        </span>
+        <span>CakeCrate<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#menu">Menu</a>
+        <a href="#why-us">Why CakeCrate</a>
+        <a href="/admin.html">Admin</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-trigger" id="headerCartBtn" aria-label="Open shopping cart"
+          aria-haspopup="dialog" aria-controls="cartDrawer">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1" />
+            <circle cx="20" cy="21" r="1" />
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+          </svg>
+          <span>Cart</span>
+          <span class="cart-badge" id="headerCartBadge" aria-live="polite">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="heroHeading">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-eyebrow">Small-batch artisanal bakery</span>
+          <h1 class="hero-title" id="heroHeading">
+            Celebration cakes baked <span>fresh</span> for every sweet moment.
+          </h1>
+          <p class="hero-copy">
+            From rich Belgian truffle layers to adorable Korean bento cakes and whipped cupcakes—pick your weight,
+            choose eggless anytime, and enjoy doorstep delivery.
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Explore Cake Menu</a>
+            <button type="button" class="btn btn-secondary" id="heroEgglessBtn">Shop Eggless Cakes</button>
+          </div>
+          <ul class="hero-perks">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Pure dairy butter &amp; cream
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Zero-egg craft kitchen option
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Handwritten message cards
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img
+              src="https://images.unsplash.com/photo-1750680230074-a2046d59ba02?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+              alt="Freshly frosted red velvet layer cake topped with berries and cream at CakeCrate" width="1000"
+              height="750" fetchpriority="high">
+          </div>
+          <div class="hero-float-card">
+            <div class="hero-float-icon" aria-hidden="true">✓</div>
+            <div>
+              <p class="hero-float-title">Baked on order</p>
+              <p class="hero-float-sub">Freshly frosted before dispatch</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu" aria-labelledby="menuHeading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Freshly Baked Menu</span>
+          <h2 class="section-title" id="menuHeading">Pick your cake &amp; weight</h2>
+          <p class="section-subtitle">
+            Tap 0.5 kg, 1 kg, or 2 kg on any cake card to see live pricing in ₹ before adding to your crate.
+          </p>
+        </div>
+
+        <!-- Filters -->
+        <div class="filter-toolbar" role="region" aria-label="Cake filters">
+          <div class="category-pills" role="group" aria-label="Filter by cake category">
+            <button type="button" class="pill-btn active" data-category="All" aria-pressed="true">All</button>
+            <button type="button" class="pill-btn" data-category="Signature Cakes" aria-pressed="false">Signature
+              Cakes</button>
+            <button type="button" class="pill-btn" data-category="Bento Cakes" aria-pressed="false">Bento Cakes</button>
+            <button type="button" class="pill-btn" data-category="Cupcakes" aria-pressed="false">Cupcakes</button>
+          </div>
+
+          <div class="filter-controls-right">
+            <label class="eggless-switch" id="egglessSwitchLabel" for="egglessToggle">
+              <input type="checkbox" id="egglessToggle" role="switch" aria-checked="false">
+              <span class="switch-track" aria-hidden="true">
+                <span class="switch-thumb"></span>
+              </span>
+              <span>Eggless Only</span>
+            </label>
+            <span class="results-meta" id="resultsCount" aria-live="polite">Loading menu...</span>
+          </div>
+        </div>
+
+        <!-- Cake Grid -->
+        <div class="cake-grid" id="cakeGrid" aria-live="polite">
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights Section -->
+    <section class="highlights-section" id="why-us" aria-labelledby="whyHeading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">The CakeCrate Promise</span>
+          <h2 class="section-title" id="whyHeading">Crafted to delight on every bite</h2>
+        </div>
+
+        <div class="highlights-grid">
+          <article class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2c1.5 3 4 4.5 4 8a4 4 0 1 1-8 0c0-3.5 2.5-5 4-8z" />
+                <path d="M8 20h8" />
+              </svg>
+            </div>
+            <h3>Baked Fresh Daily</h3>
+            <p>Every sponge is whisked in small batches each morning—never frozen, never rushed.</p>
+          </article>
+
+          <article class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z" />
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>
+            </div>
+            <h3>Dedicated Eggless Line</h3>
+            <p>Filter for clearly tagged eggless cakes crafted with velvety texture and rich flavor.</p>
+          </article>
+
+          <article class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="3" width="15" height="13" />
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
+                <circle cx="5.5" cy="18.5" r="2.5" />
+                <circle cx="18.5" cy="18.5" r="2.5" />
+              </svg>
+            </div>
+            <h3>Careful Chilled Delivery</h3>
+            <p>Insulated cake crates keep delicate frosting intact right up to your doorstep.</p>
+          </article>
+
+          <article class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </div>
+            <h3>Personal Note Included</h3>
+            <p>Add a complimentary birthday or anniversary note right inside our checkout form.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand footer-brand">
+            <span class="brand-mark">
+              <img src="/images/logo.jpg" alt="CakeCrate Premium Cake Shop logo" class="brand-logo-img" width="52"
+                height="52" loading="lazy">
+            </span>
+            <span>CakeCrate<span class="brand-dot">.</span></span>
+          </div>
+          <p>Warm, handcrafted celebration cakes delivered daily across Bengaluru. Baked with love, pure butter, and
+            zero shortcuts.</p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#menu">Full Cake Menu</a></li>
+            <li><a href="#why-us">Why CakeCrate</a></li>
+            <li><a href="/admin.html">Bakery Admin Dashboard</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Visit &amp; Hours</h4>
+          <ul class="footer-links">
+            <li>28 Artisan Lane, Indiranagar</li>
+            <li>Open Daily: 9:00 AM – 9:30 PM</li>
+            <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 CakeCrate Bakery. All rights reserved.</span>
+        <span>Freshly baked with Node.js &amp; Express.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Fixed Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile quick navigation">
+    <button type="button" class="bottom-nav-btn active" id="mobileMenuBtn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" />
+        <rect x="14" y="3" width="7" height="7" />
+        <rect x="14" y="14" width="7" height="7" />
+        <rect x="3" y="14" width="7" height="7" />
+      </svg>
+      <span>Menu</span>
+    </button>
+    <button type="button" class="bottom-nav-btn" id="mobileEgglessBtn" aria-pressed="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z" />
+        <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+      </svg>
+      <span>Eggless</span>
+    </button>
+    <button type="button" class="bottom-nav-btn" id="mobileCartBtn" aria-label="Open cart" aria-haspopup="dialog"
+      aria-controls="cartDrawer">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="9" cy="21" r="1" />
+        <circle cx="20" cy="21" r="1" />
+        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+      </svg>
+      <span>Cart</span>
+      <span class="bottom-nav-badge" id="mobileCartBadge">0</span>
+    </button>
+  </nav>
+
+  <!-- Slide-out Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle"
+    aria-hidden="true">
+    <div class="drawer-header">
+      <h2 id="cartDrawerTitle">Your Cake Crate</h2>
+      <button type="button" class="icon-btn" id="closeCartBtn" aria-label="Close shopping cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-scroll">
+      <div class="cart-empty" id="cartEmptyState">
+        <div class="cart-empty-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1" />
+            <circle cx="20" cy="21" r="1" />
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+          </svg>
+        </div>
+        <h3>Your crate is empty</h3>
+        <p>Add a delicious cake, bento box, or cupcake pack to get started.</p>
+        <button type="button" class="btn btn-primary" id="browseFromEmptyBtn">Browse Cakes</button>
+      </div>
+
+      <div id="cartFilledState" class="hidden">
+        <div class="cart-items" id="cartItemsList"></div>
+
+        <div class="cart-summary">
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="cartSubtotal">₹0</span>
+          </div>
+          <div class="summary-row">
+            <span>Chilled Delivery</span>
+            <span class="free-tag">FREE</span>
+          </div>
+          <div class="summary-row total">
+            <span>Total</span>
+            <span id="cartTotal">₹0</span>
+          </div>
+        </div>
+
+        <form class="checkout-form" id="checkoutForm" novalidate>
+          <h3 class="checkout-heading">Delivery Details</h3>
+
+          <div class="form-field">
+            <label for="customerName">Full Name</label>
+            <input type="text" id="customerName" name="name" placeholder="e.g. Aarav Mehta" required
+              autocomplete="name">
+          </div>
+
+          <div class="form-field">
+            <label for="customerPhone">Phone Number</label>
+            <input type="tel" id="customerPhone" name="phone" placeholder="10-digit mobile number" required
+              autocomplete="tel">
+          </div>
+
+          <div class="form-field">
+            <label for="customerAddress">Delivery Address</label>
+            <textarea id="customerAddress" name="address" placeholder="House / Flat no., street, landmark, PIN code"
+              required autocomplete="street-address"></textarea>
+          </div>
+
+          <div class="form-field">
+            <label for="deliveryDate">Delivery Date</label>
+            <input type="date" id="deliveryDate" name="deliveryDate" required>
+          </div>
+
+          <div class="form-field">
+            <label for="cakeNote">Message on Cake / Card (Optional)</label>
+            <input type="text" id="cakeNote" name="note" maxlength="160" placeholder="e.g. Happy Birthday Neha!">
+          </div>
+
+          <div class="form-error hidden" id="checkoutError" role="alert"></div>
+
+          <button type="submit" class="btn btn-primary btn-block" id="placeOrderBtn">
+            Place Order
+          </button>
+        </form>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Order Confirmation Modal -->
+  <div class="modal-backdrop" id="confirmationModal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle"
+    aria-hidden="true">
+    <div class="modal-card">
+      <div class="success-check-wrap" aria-hidden="true">
+        <svg class="success-svg" viewBox="0 0 52 52" fill="none">
+          <circle class="success-circle" cx="26" cy="26" r="24" />
+          <path class="success-check" d="M15 27l7.5 7.5L37 19" />
+        </svg>
+      </div>
+
+      <h2 id="confirmTitle">Order Confirmed!</h2>
+      <p class="modal-subtitle">Thank you for choosing CakeCrate. Our bakers are preparing your crate fresh.</p>
+
+      <div class="order-id-box">
+        <span class="order-id-label">Your Order ID</span>
+        <span class="order-id-value" id="confirmOrderId">CAKE-101</span>
+      </div>
+
+      <div class="confirm-details">
+        <div>
+          <span>Delivering to</span>
+          <strong id="confirmCustomerName">—</strong>
+        </div>
+        <div>
+          <span>Delivery Date</span>
+          <strong id="confirmDeliveryDate">—</strong>
+        </div>
+        <div>
+          <span>Total Amount</span>
+          <strong id="confirmTotal">₹0</strong>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" id="copyOrderIdBtn">Copy Order ID</button>
+        <button type="button" class="btn btn-primary" id="continueShoppingBtn">Continue Shopping</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Region -->
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="/script.js" defer></script>
+</body>
+
+</html>
