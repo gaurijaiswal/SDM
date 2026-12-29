@@ -1,0 +1,24 @@
+{
+  "name": "cakecrate",
+  "version": "1.0.0",
+  "description": "Mobile-friendly e-commerce artisanal cake bakery storefront and admin dashboard built with HTML, CSS, JavaScript, and Express.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "bakery",
+    "ecommerce",
+    "cakes",
+    "express",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

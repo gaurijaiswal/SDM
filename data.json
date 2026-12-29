@@ -1,0 +1,137 @@
+{
+  "nextOrderNumber": 102,
+  "cakes": [
+    {
+      "id": "cake-1",
+      "name": "Belgian Chocolate Truffle",
+      "category": "Signature Cakes",
+      "price": 590,
+      "eggless": true,
+      "available": true,
+      "description": "Rich 70% dark chocolate sponge layered with silky Belgian ganache and cocoa dust.",
+      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "cake-2",
+      "name": "Classic Red Velvet Berry",
+      "category": "Signature Cakes",
+      "price": 640,
+      "eggless": false,
+      "available": true,
+      "description": "Velvety cocoa-hinted sponge finished with tangy cream cheese frosting and fresh berries.",
+      "image": "https://images.unsplash.com/photo-1687877858381-e98c32796861?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "cake-3",
+      "name": "Blueberry Baked Cheesecake",
+      "category": "Signature Cakes",
+      "price": 690,
+      "eggless": true,
+      "available": true,
+      "description": "Creamy slow-baked cheesecake on a buttery biscuit crust topped with wild blueberry compote.",
+      "image": "https://images.unsplash.com/photo-1567327613485-fbc7bf196198?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "cake-4",
+      "name": "Strawberry Shortcake Bento",
+      "category": "Bento Cakes",
+      "price": 390,
+      "eggless": true,
+      "available": true,
+      "description": "Petite celebration cake layered with Chantilly cream and juicy seasonal strawberries.",
+      "image": "https://images.unsplash.com/photo-1647188842142-ab7fb7178eb8?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "cake-5",
+      "name": "Dark Fudge Celebration Bento",
+      "category": "Bento Cakes",
+      "price": 420,
+      "eggless": false,
+      "available": true,
+      "description": "Glossy espresso-kissed chocolate fudge bento made for cozy two-person celebrations.",
+      "image": "https://images.unsplash.com/photo-1605807646983-377bc5a76493?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "cake-6",
+      "name": "Vanilla Bean Confetti Bento",
+      "category": "Bento Cakes",
+      "price": 360,
+      "eggless": true,
+      "available": true,
+      "description": "Soft Madagascar vanilla sponge swirled with pastel buttercream and rainbow sprinkles.",
+      "image": "https://images.unsplash.com/photo-1587668178277-295251f900ce?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "cake-7",
+      "name": "Assorted Frosting Cupcakes",
+      "category": "Cupcakes",
+      "price": 340,
+      "eggless": true,
+      "available": true,
+      "description": "Freshly piped box of vanilla, rose, and berry cupcakes topped with light whipped frosting.",
+      "image": "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "cake-8",
+      "name": "Choco Swirl Bakery Cupcakes",
+      "category": "Cupcakes",
+      "price": 380,
+      "eggless": false,
+      "available": true,
+      "description": "Moist cocoa cupcakes crowned with whipped ganache swirls and delicate chocolate curls.",
+      "image": "https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "CAKE-101",
+      "customerName": "gauri jaiswal",
+      "phone": "7894561238",
+      "address": "126 anguli  mal nagar,nagpur",
+      "deliveryDate": "2026-12-22",
+      "note": "happy birthday",
+      "items": [
+        {
+          "cakeId": "cake-5",
+          "name": "Dark Fudge Celebration Bento",
+          "weight": "0.5 kg",
+          "unitPrice": 420,
+          "quantity": 1,
+          "lineTotal": 420
+        }
+      ],
+      "total": 420,
+      "status": "Pending",
+      "createdAt": "2026-12-21T07:57:15.366Z"
+    },
+    {
+      "orderId": "CAKE-100",
+      "customerName": "Ananya Sharma",
+      "phone": "9876543210",
+      "address": "14 Blossom Residency, Indiranagar, Bengaluru 560038",
+      "deliveryDate": "2026-12-22",
+      "note": "Happy Birthday Riya!",
+      "items": [
+        {
+          "cakeId": "cake-1",
+          "name": "Belgian Chocolate Truffle",
+          "weight": "1 kg",
+          "unitPrice": 1090,
+          "quantity": 1,
+          "lineTotal": 1090
+        },
+        {
+          "cakeId": "cake-7",
+          "name": "Assorted Frosting Cupcakes",
+          "weight": "0.5 kg",
+          "unitPrice": 340,
+          "quantity": 1,
+          "lineTotal": 340
+        }
+      ],
+      "total": 1430,
+      "status": "Pending",
+      "createdAt": "2026-12-21T06:30:00.000Z"
+    }
+  ]
+}
